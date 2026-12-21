@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sanka Narendhar 👋</h1>
+<h1 align="center">Hi, I'm Sanka Narendhar </h1>
 <p align="center">
   <strong>Computer Science Undergraduate · Full-Stack Development · AI/ML Enthusiast</strong>
 </p>
